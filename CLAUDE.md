@@ -19,6 +19,14 @@
 
 - I use ephemeral markdown docs for multisession coordination and context. Read and update them as needed, but treat them as process scaffolding: their vocabulary (phase/step numbers, process decisions, open questions, the coordination plan itself) must not appear in commit messages. That a change was made under "phase 3" or "per the plan doc" is session context, invisible to a future reader of `git log`. Translate the change into its own terms.
 
+## Agent conventions
+
+My shared conventions live in `~/agent-conventions/`. Read the relevant file before acting, whether or not I name it. Repository instructions take precedence.
+
+- Drafting, reviewing, or posting a GitHub issue, pull request, comment, or review: `github-drafting.md`, which names the other guides that apply.
+- Writing documentation, docstrings, or source comments: `technical-writing.md`.
+- Keeping a local work document: `work-doc-template.md`.
+
 ## Env
 
 - This env aliases `rm`/`cp`/`mv` to `-i`; bash-tool calls may hang on the confirm prompt.
