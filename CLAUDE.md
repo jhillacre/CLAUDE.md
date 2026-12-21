@@ -23,7 +23,7 @@
 
 My shared conventions live in `~/agent-conventions/`. Read the relevant file before acting, whether or not I name it. Repository instructions take precedence.
 
-- Drafting, reviewing, or posting a GitHub issue, pull request, comment, or review: `github-drafting.md`, which names the other guides that apply.
+- Drafting, reviewing, or posting a GitHub issue, pull request, comment, or pull request review: read `github-authoring.md` (what the text says), `github-drafting.md` (where drafts live and their ledgers), and `github-posting.md` (draft files, lint, `gh` commands) in full before writing.
 - Writing documentation, docstrings, or source comments: `technical-writing.md`.
 - Keeping a local work document: `work-doc-template.md`.
 
