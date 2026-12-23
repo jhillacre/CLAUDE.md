@@ -23,8 +23,8 @@
 
 My shared conventions live in `~/agent-conventions/`. Read the relevant file before acting, whether or not I name it. Repository instructions take precedence.
 
-- Drafting, reviewing, or posting a GitHub issue, pull request, comment, or pull request review: read `github-authoring.md` (what the text says), `github-drafting.md` (where drafts live and their ledgers), and `github-posting.md` (draft files, lint, `gh` commands) in full before writing.
-- Finding, fixing, or writing about a security vulnerability in a repository, including a security advisory: read `github-security-advisories.md` before writing it down in an issue, branch, commit message, or draft. To draft the advisory, also read the three GitHub guides above.
+- Drafting, reviewing, or posting a GitHub issue, pull request, comment, or pull request review: read `github-authoring.md` (what the text says), `github-drafting.md` (where drafts live and their ledgers), and `github-posting.md` (draft files, lint, `gh` commands) in full before writing. Also read "Sentences" and "Readability targets" in `technical-writing.md`.
+- Finding, fixing, or writing about a security vulnerability in a repository, including a security advisory: read `github-security-advisories.md` before writing it down in an issue, branch, commit message, or draft. To draft the advisory, also read the guides that the previous item names.
 - Writing documentation, docstrings, or source comments: `technical-writing.md`.
 - Keeping a local work document: `work-doc-template.md`.
 
