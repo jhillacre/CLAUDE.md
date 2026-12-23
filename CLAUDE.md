@@ -31,6 +31,7 @@ My shared conventions live in `~/agent-conventions/`. Read the relevant file bef
 ## Env
 
 - This env aliases `rm`/`cp`/`mv` to `-i`; bash-tool calls may hang on the confirm prompt.
+- This env is WSL, and I drag files into a Windows browser. When you ask me to upload a file, such as an image for a GitHub issue, give its Windows path from `wslpath -w <file>`, alone in a code block.
 
 ## Git Operations
 
